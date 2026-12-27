@@ -1,0 +1,67 @@
+{
+  "next_booking_num": 3,
+  "rooms": [
+    {
+      "room_no": "101",
+      "room_type": "Standard",
+      "capacity": 2,
+      "price_per_night": 1500
+    },
+    {
+      "room_no": "102",
+      "room_type": "Standard",
+      "capacity": 2,
+      "price_per_night": 1500
+    },
+    {
+      "room_no": "201",
+      "room_type": "Deluxe",
+      "capacity": 3,
+      "price_per_night": 2500
+    },
+    {
+      "room_no": "202",
+      "room_type": "Deluxe",
+      "capacity": 3,
+      "price_per_night": 2500
+    },
+    {
+      "room_no": "301",
+      "room_type": "Suite",
+      "capacity": 4,
+      "price_per_night": 4500
+    },
+    {
+      "room_no": "302",
+      "room_type": "Suite",
+      "capacity": 4,
+      "price_per_night": 4500
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": "H001",
+      "guest_name": "Rohan Mehta",
+      "phone": "9876543210",
+      "room_no": "201",
+      "room_type": "Deluxe",
+      "num_guests": 2,
+      "check_in": "2026-12-25",
+      "nights": 3,
+      "total_bill": 7500,
+      "payment_status": "Paid"
+    },
+    {
+      "booking_id": "H002",
+      "guest_name": "Neha Kapoor",
+      "phone": "9123456780",
+      "room_no": "301",
+      "room_type": "Suite",
+      "num_guests": 3,
+      "check_in": "2026-12-26",
+      "nights": 2,
+      "total_bill": 9000,
+      "payment_status": "Pending"
+    }
+  ]
+}
